@@ -1,4 +1,4 @@
-# 2025 Spring CSS 143 B Computer Programming II
+# 2025 Summer CSS 143 B Computer Programming II
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/a9a5cd0c-41e5-4cc4-8753-bf8e1004d092" />
 
@@ -75,7 +75,7 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 ## Tentative Schedule
 
-[UWB Spring Quarter Info](https://www.washington.edu/students/reg/2425cal.html#Q2)
+[UWB Summer Quarter Info](https://www.washington.edu/students/reg/2425cal.html#Q2)
 
 | Date       | Week | Topics                                                                         |
 |------------|------|--------------------------------------------------------------------------------|
