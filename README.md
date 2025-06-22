@@ -1,12 +1,12 @@
-# 2024 Spring CSS 143 B Computer Programming II
+# 2025 Spring CSS 143 B Computer Programming II
 
-<img width="580" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2024-Spring/assets/252020/1d1a00ee-b891-4cf8-a964-48039b77019f">
+<img width="580" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2025-Spring/assets/252020/1d1a00ee-b891-4cf8-a964-48039b77019f">
 
 ## Prerequisites
 
 A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 
-<img width="20%" alt="image" src="https://user-images.githubusercontent.com/252020/192589322-2b94535d-d700-4c72-8baf-cf85fdddd8be.png">  Concurrent enrollment in [CSSSKL 143 (A, B or C)](https://www.washington.edu/students/timeschd/B/SPR2024/css.html) required.
+<img width="20%" alt="image" src="https://user-images.githubusercontent.com/252020/192589322-2b94535d-d700-4c72-8baf-cf85fdddd8be.png">  Concurrent enrollment in [CSSSKL 143 (A, B or C)](https://www.washington.edu/students/timeschd/B/SPR2025/css.html) required.
 
 ## Course Objectives
 
@@ -48,7 +48,7 @@ All grades will be listed as percentages in the Canvas LMS. The conversion table
 final grade. For example, earning 950 points (or 95%) will get a 4.0. If you earn 750 points (or 75%) you will earn a
 2.0.
 
-<img width="50%" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2024-Spring/assets/252020/9e91bf6f-311a-4411-9794-eabc3e93da32">
+<img width="50%" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2025-Spring/assets/252020/9e91bf6f-311a-4411-9794-eabc3e93da32">
 
 ## Textbooks & Readings
 
@@ -77,7 +77,7 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 ## Tentative Schedule
 
-[UWB Spring Quarter Info](https://www.washington.edu/students/timeschd/B/SPR2024/css.html)
+[UWB Spring Quarter Info](https://www.washington.edu/students/timeschd/B/SPR2025/css.html)
 
 | Date       | Week | Topics                                                                                                                                       |
 |------------|------|----------------------------------------------------------------------------------------------------------------------------------------------|
