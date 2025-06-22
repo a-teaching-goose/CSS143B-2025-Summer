@@ -23,7 +23,6 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 | Lecturer           | Peng Du {[LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Prof](https://www.ratemyprofessors.com/professor/2704152)}, He/Him, and OK to call me "Peng" |
 | Grader             | Avah Afshari (email: aleka523@uw.edu, @AvahHawk in Discord group)                                                                                                                            |
 | TA (volenteering)  | Kevin Blair (@MadArkadian on Discord)                                                                                                                                         |
-| Coco, an AI helper | [LINK](http://54.183.164.220:8081/), please read [terms of use](http://54.183.164.220:8081/terms)                                                                             |
 | Email              | pengdu@uw.edu ([CSS143] MUST show on subject)                                                                                                                                 |
 | Office Hours       | Discord ([use this invite to join](https://discord.gg/z9uuRrFQU4))                                                                                                            |
 | 1-on-1 meeting     | Schedule it via [Calendly](https://calendly.com/rick-peng-du/143-1on1-meeting)                                                                                                
