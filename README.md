@@ -14,25 +14,25 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 
 ## Course Info
 
-| Key Info           |                                                                                                                                                                               |
-|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Date & Time        | TTh 11:15am - 1:45pm                                                                                                                                                       |
-| Lecture Location   | UW 1, room 040                                                                                                                                                                
-| Zoom               | [Link](https://washington.zoom.us/j/91910070985?pwd=1lFNk8snLp8bWUnAR0fEQ88ZdPVf0p.1) <br/>Lecture is **in-person**.                                                                     |
-| Lecture Recording  | [YouTube Playlist](https://youtube.com/playlist?list=PLmZYijop2pDbvcFBo_00k0QpdHPnG4PJV&si=G89JJOBlQltn2W_u) (recorded with the best effort)                                  |
-| Lecturer           | Peng Du {[LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Prof](https://www.ratemyprofessors.com/professor/2704152)}, He/Him, and OK to call me "Peng" |
-| Grader             | Avah Afshari (email: aleka523@uw.edu, @AvahHawk in Discord group)                                                                                                                            |
-| TA (volenteering)  | Kevin Blair (@MadArkadian on Discord)                                                                                                                                         |
-| Email              | pengdu@uw.edu ([CSS143] MUST show on subject)                                                                                                                                 |
-| Office Hours       | Discord ([use this invite to join](https://discord.gg/z9uuRrFQU4))                                                                                                            |
-| 1-on-1 meeting     | Schedule it via [Calendly](https://calendly.com/rick-peng-du/143-1on1-meeting)                                                                                                
+| Key Info          |                                                                                                                                                                               |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Date & Time       | TTh 11:15am - 1:45pm                                                                                                                                                          |
+| Lecture Location  | UW 1, room 040                                                                                                                                                                
+| Zoom              | [Link](https://washington.zoom.us/j/91910070985?pwd=1lFNk8snLp8bWUnAR0fEQ88ZdPVf0p.1) <br/>Lecture is **in-person**.                                                          |
+| Lecture Recording | [YouTube Playlist](https://youtube.com/playlist?list=PLmZYijop2pDbvcFBo_00k0QpdHPnG4PJV&si=G89JJOBlQltn2W_u) (recorded with the best effort)                                  |
+| Lecturer          | Peng Du {[LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Prof](https://www.ratemyprofessors.com/professor/2704152)}, He/Him, and OK to call me "Peng" |
+| Grader            | Avah Afshari (email: aleka523@uw.edu, @AvahHawk in Discord group)                                                                                                             |
+| TA (volenteering) | Kevin Blair (@MadArkadian on Discord)                                                                                                                                         |
+| Email             | pengdu@uw.edu ([CSS143] MUST show on subject)                                                                                                                                 |
+| Office Hours      | Discord ([use this invite to join](https://discord.gg/z9uuRrFQU4))                                                                                                            |
+| 1-on-1 meeting    | Schedule it via [Calendly](https://calendly.com/rick-peng-du/143-1on1-meeting)                                                                                                
 
 ### Coursework Distribution
 
 | Course Work               | Grading % |
 |---------------------------|-----------|
 | Homeworks                 | 40        |
-| Quiz & In-class exercises | 10         |
+| Quiz & In-class exercises | 10        |
 | Midterm exam              | 20        |
 | Final exam                | 30        |
 
@@ -77,18 +77,18 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 [UWB Spring Quarter Info](https://www.washington.edu/students/reg/2425cal.html#Q2)
 
-| Date       | Week | Topics                                                                                                                                                         |
-|------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 6/24, 6/26        | 1    | Course intro<br/>Java basics<br/>Git & GitHub<br/>Intro to homework submission                                                                                                                                   |
-| 7/1, 7/3  | 2    | Java OOP, cont.                                                                 |                                                                                                                        |
-| 7/8, 7/10       | 3    | Java OOP<br/>ADT concepts<br/>Intro to Testing<<br/>Debugging & exception                                                                                                                 |
-| 7/15, 7/17 | 4    | "Linear" ADTs: List (Array, Linked List)                                                                                                                       |
-| 7/22, 7/24 | 5    | Linked List                                                                                                         |
-| 7/29, 7/31   |6    | More on Linked List<br/>Recursion                                                                                          |
-| 8/5, 8/7 | 7    | "Linear" ADTs: Stack, Queue<br/> Complexity                                                                                                             |
-| 8/12, 8/14       |8    |                                                                                                                                    |
-| 8/19       | 9    |  *Last Class* Tree ADT<br/>Final project                                                                                                                                                 |                                                                                                                                
-| 8/21 | 9    |Final Exam during Class Hour |
+| Date       | Week | Topics                                                                         |
+|------------|------|--------------------------------------------------------------------------------|
+| 6/24, 6/26 | 1    | Course intro<br/>Java basics<br/>Git & GitHub<br/>Intro to homework submission |
+| 7/1, 7/3   | 2    | Java OOP (Class Design I), cont.                                               |                                                                                                                        |
+| 7/8, 7/10  | 3    | Java OOP (Class Design II)<br/>ADT concepts<br/>Intro to Testing<br/>          |
+| 7/15, 7/17 | 4    | Debugging and Exceptions<br/>Midterm 1                                         |
+| 7/22, 7/24 | 5    | Inheritance                                                                    |
+| 7/29, 7/31 | 6    | Recursion                                                                      |
+| 8/5, 8/7   | 7    | Linked Structures<br/>Midterm 2                                                |
+| 8/12, 8/14 | 8    | Complexity<br/>Sorting and Interfaces<br/>Final project                        |
+| 8/19       | 9    | *Last week of class* Tree ADT                                                  |
+| 8/21       | 9    | Final Exam during class hour                                                   |
 
 ## Computer
 
