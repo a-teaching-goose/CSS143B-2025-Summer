@@ -1,4 +1,4 @@
-# 2025 Summer CSS 143 B Computer Programming II
+# 2025 Summer CSS 143 A Computer Programming II
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/a9a5cd0c-41e5-4cc4-8753-bf8e1004d092" />
 
