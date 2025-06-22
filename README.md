@@ -88,7 +88,7 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 | 8/5, 8/7   | 7    | Linked Structures<br/>Midterm 2                                                |
 | 8/12, 8/14 | 8    | Complexity<br/>Sorting and Interfaces<br/>Final project                        |
 | 8/19       | 9    | *Last week of class* Tree ADT                                                  |
-| 8/21       | 9    | Final Exam during class hour                                                   |
+| 8/21       | 9    | Final Exam during last lecture class hour                                      |
 
 ## Computer
 
