@@ -1,12 +1,12 @@
 # 2025 Spring CSS 143 B Computer Programming II
 
-<img width="580" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2025-Spring/assets/252020/1d1a00ee-b891-4cf8-a964-48039b77019f">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a9a5cd0c-41e5-4cc4-8753-bf8e1004d092" />
 
 ## Prerequisites
 
 A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 
-<img width="20%" alt="image" src="https://user-images.githubusercontent.com/252020/192589322-2b94535d-d700-4c72-8baf-cf85fdddd8be.png">  Concurrent enrollment in [CSSSKL 143 (A, B or C)](https://www.washington.edu/students/timeschd/B/SPR2025/css.html) required.
+<img width="20%" alt="image" src="https://user-images.githubusercontent.com/252020/192589322-2b94535d-d700-4c72-8baf-cf85fdddd8be.png">  Concurrent enrollment in [CSSSKL 143 (A, B or C)](https://sdb.admin.uw.edu/timeschd/uwnetid/sln.asp?QTRYR=SUM+2025&SLN=10878) required.
 
 ## Course Objectives
 
