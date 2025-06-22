@@ -62,7 +62,7 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 ## Class Communication
 
-<img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/192173179-fd1fa24e-5674-466b-a67e-67bfb02cf177.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
 
 ## Lecture
 
