@@ -66,7 +66,7 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 ## Lecture
 
-- Usually 1.5 hours long.
+- Usually 2 hours long, with breaks every 45 min.
 - Instructor uses PPTs and live coding.
 - There will be Zoom broadcasting and recording to the best effort.
 - Recording and slides are for reference only and tentative to change even after the lecture. These will be available on
