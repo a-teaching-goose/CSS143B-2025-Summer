@@ -113,7 +113,7 @@ of being a competing option with the IDE you already know.
 
 ## What to Bring to The Lecture
 
-<img width="720" alt="image" src="https://user-images.githubusercontent.com/252020/192174080-8dc4c8b6-8bea-4966-ba8f-da7233223d8c.png">
+<img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/192174080-8dc4c8b6-8bea-4966-ba8f-da7233223d8c.png">
 
 ## Class Attendance
 
