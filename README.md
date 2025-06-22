@@ -38,7 +38,7 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 
 ## Exams
 
-<img width="527" alt="image" src="https://user-images.githubusercontent.com/252020/192592724-9af8676d-c605-4b04-9d9f-6b89525d75c4.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/edb7adb9-5525-4546-83e0-170c7463c47f" />
 
 ### Grading Rubric
 
@@ -46,7 +46,7 @@ All grades will be listed as percentages in the Canvas LMS. The conversion table
 final grade. For example, earning 950 points (or 95%) will get a 4.0. If you earn 750 points (or 75%) you will earn a
 2.0.
 
-<img width="50%" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2025-Spring/assets/252020/9e91bf6f-311a-4411-9794-eabc3e93da32">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/01a666dc-b2aa-4c5e-ba1b-f432ebce6668" />
 
 ## Textbooks & Readings
 
@@ -75,21 +75,20 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 
 ## Tentative Schedule
 
-[UWB Spring Quarter Info](https://www.washington.edu/students/timeschd/B/SPR2025/css.html)
+[UWB Spring Quarter Info](https://www.washington.edu/students/reg/2425cal.html#Q2)
 
-| Date       | Week | Topics                                                                                                                                       |
-|------------|------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| 3/25, 3/27 | 1    | Course intro<br/>Java basics<br/>homework submission                                                                                         |
-| 4/1, 4/3   | 2    | Java basics, cont.<br/>Debugging, Testing, Learn with ChatGPT                                                                                |
-| 4/8, 4/10  | 3    | Java OOP                                                                                                                                     |
-| 4/15, 4/17 | 4    | More Java OOP<br/>"Linear" ADTs: List (Array, Linked List)                                                                                   |
-| 4/22, 4/24 | 5    | Complexity<br/>Midterm 1 on 4/24                                                                                                             |
-| 4/29, 5/1  | 6    | More "Linear" ADTs: Stack, Queue                                                                                                             |
-| 5/6, 5/8   | 7    | Dictionary ADT                                                                                                       |
-| 5/13, 5/15 | 8    | Recursion<br/>Tree ADT<br/>Midterm 2 on 5/15                                                                                                   |
-| 5/20, 5/22 | 9    | More on Tree ADT<br/>Final project intro and walk through           |
-| 5/27, 5/29 | 10   | No class on 5/27 (Memorial Day)<br/>5/29 Final project. Last lecture.                                                                        |                                                                                                                   
-| 6/3        | 11   | [Final Exam](https://www.uwb.edu/academic-calendar/wp-content/uploads/sites/49/2023/08/Final-Exam-Policy-for-the-School-of-STEM-5_19_21.pdf) | 
+| Date       | Week | Topics                                                                                                                                                         |
+|------------|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 6/24, 6/26        | 1    | Course intro<br/>Java basics<br/>Git & GitHub<br/>Intro to homework submission                                                                                                                                   |
+| 7/1, 7/3  | 2    | Java OOP, cont.                                                                 |                                                                                                                        |
+| 7/8, 7/10       | 3    | Java OOP<br/>ADT concepts<br/>Intro to Testing<<br/>Debugging & exception                                                                                                                 |
+| 7/15, 7/17 | 4    | "Linear" ADTs: List (Array, Linked List)                                                                                                                       |
+| 7/22, 7/24 | 5    | Linked List                                                                                                         |
+| 7/29, 7/31   |6    | More on Linked List<br/>Recursion                                                                                          |
+| 8/5, 8/7 | 7    | "Linear" ADTs: Stack, Queue<br/> Complexity                                                                                                             |
+| 8/12, 8/14       |8    |                                                                                                                                    |
+| 8/19       | 9    |  *Last Class* Tree ADT<br/>Final project                                                                                                                                                 |                                                                                                                                
+| 8/21 | 9    |Final Exam during Class Hour |
 
 ## Computer
 
