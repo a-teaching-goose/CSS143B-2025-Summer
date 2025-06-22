@@ -31,11 +31,10 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 
 | Course Work               | Grading % |
 |---------------------------|-----------|
-| Homeworks                 | 30        |
-| Quiz & In-class exercises | 5         |
-| Midterm exam              | 40        |
+| Homeworks                 | 50        |
+| Quiz & In-class exercises | 10         |
+| Midterm exam              | 15        |
 | Final exam                | 25        |
-| Total                     | 100       |
 
 ## Exams
 
