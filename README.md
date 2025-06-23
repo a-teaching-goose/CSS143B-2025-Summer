@@ -130,6 +130,25 @@ You **may use ChatGPT or similar tools** for homework, with these guidelines:
   // Prompted ChatGPT: "Explain how Java inheritance differs from interfaces"
   // Adjusted and verified the output with my own notes
 
+### 📚 How We Use ChatGPT in This Class
+
+| **Basic Uses**                              | **Advanced Uses**                                                                 |
+|---------------------------------------------|------------------------------------------------------------------------------------|
+| Ask questions about C++ syntax               | Summarize lecture transcripts                                                     |
+| Get explanations for memory layout topics    | Make learning flashcards for practice                                             |
+| Debug small code snippets                    | Help organize lecture notes into structured study guides                          |
+| Review key concepts like pointers and arrays | Draft reflections, peer feedback, or assignment planning                          |
+
+### ✅ Do’s and ❌ Don’ts of AI Use in This Class
+
+| ✅ Do This | ❌ Don’t Do This |
+|-----------|------------------|
+| Use AI to clarify concepts (e.g., “What’s the difference between inheritance and composition?”) | Don’t copy and paste full solutions without understanding them |
+| Ask AI to generate practice problems or test cases | Don’t use AI to complete quizzes, exams, or any "no AI" assessments |
+| Use AI to help debug code — but review the fix and understand it | Don’t rely on AI as your only learning method — use it alongside class materials |
+| Ask AI for step-by-step explanations and compare with your notes | Don’t submit code written entirely by AI without review or edits |
+| Include a comment when AI helped you: `// Prompted ChatGPT: "Explain bubble sort"` | Don’t pretend AI-generated work is fully your own without attribution |
+
 ## Operating System
 
 JAVA will be used for programming, and it is cross-platform ("write once, run anywhere"). There's no specific
