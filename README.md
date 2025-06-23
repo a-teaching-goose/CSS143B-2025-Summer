@@ -99,6 +99,37 @@ Notifications for this course (Links to an external site.) to be at least as fre
 announcements, etc. via Canvas, you need to be able to receive them. All students must have a valid email account that
 they check on a daily basis.
 
+## 🤖 Responsible Use of AI Tools (e.g., ChatGPT)
+
+In this class, we treat tools like ChatGPT as part of your professional learning toolkit. You are encouraged to use them to explore ideas, clarify concepts, and debug issues — **but not to blindly copy answers**.
+
+### Why We Use AI in This Course
+AI tools are rapidly becoming standard in software development and technical problem solving. This course will help you build **AI literacy** by learning:
+- When to use AI tools productively
+- How to ask effective prompts
+- How to evaluate and debug AI-generated responses
+
+Think of this class as your **AI driving school** — we’re learning how to drive with tools, not be passengers to them.
+
+### If I Say “Ask ChatGPT”...
+If I suggest you “ask ChatGPT,” it’s **not because I don’t want to help** — it’s because I want you to:
+- Try formulating a question and **see how AI responds**
+- Develop confidence in using modern tools as a first pass
+
+That said, if you’re **unsure what to ask** or how to get a useful response, always feel free to:
+- Ask me to help you write a good prompt
+- Walk through the AI response together during office hours or class
+
+> The goal is for you to **learn how to use AI effectively**, not to figure it out alone.
+
+### Expectations When Using AI Tools
+You **may use ChatGPT or similar tools** for homework, with these guidelines:
+- **Understand the output** — do not submit anything you don’t fully understand.
+- **Be transparent** — if you used AI, leave a brief note like:
+  ```java
+  // Prompted ChatGPT: "Explain how Java inheritance differs from interfaces"
+  // Adjusted and verified the output with my own notes
+
 ## Operating System
 
 JAVA will be used for programming, and it is cross-platform ("write once, run anywhere"). There's no specific
