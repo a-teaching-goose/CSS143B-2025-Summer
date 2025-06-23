@@ -134,7 +134,7 @@ You **may use ChatGPT or similar tools** for homework, with these guidelines:
 
 | **Basic Uses**                              | **Advanced Uses**                                                                 |
 |---------------------------------------------|------------------------------------------------------------------------------------|
-| Ask questions about C++ syntax               | Summarize lecture transcripts                                                     |
+| Ask questions about JAVA syntax               | Summarize lecture transcripts                                                     |
 | Get explanations for memory layout topics    | Make learning flashcards for practice                                             |
 | Debug small code snippets                    | Help organize lecture notes into structured study guides                          |
 | Review key concepts like pointers and arrays | Draft reflections, peer feedback, or assignment planning                          |
