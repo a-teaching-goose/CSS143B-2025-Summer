@@ -19,7 +19,7 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 | Date & Time       | TTh 11:15am - 1:45pm                                                                                                                                                          |
 | Lecture Location  | UW 1, room 040                                                                                                                                                                
 | Zoom              | [Link](https://washington.zoom.us/j/91910070985?pwd=1lFNk8snLp8bWUnAR0fEQ88ZdPVf0p.1) <br/>Lecture is **in-person**.                                                          |
-| Lecture Recording | [YouTube Playlist](https://youtube.com/playlist?list=PLmZYijop2pDbvcFBo_00k0QpdHPnG4PJV&si=G89JJOBlQltn2W_u) (recorded with the best effort)                                  |
+| Lecture Recording | [YouTube Playlist](https://youtube.com/playlist?list=PLmZYijop2pDatP34RIAYGXsCJfNTUG5RR&si=5MJwtYU9HSEyxiuD) (recorded with the best effort)                                  |
 | Lecturer          | Peng Du {[LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Prof](https://www.ratemyprofessors.com/professor/2704152)}, He/Him, and OK to call me "Peng" |
 | Grader            | Avah Afshari (email: aleka523@uw.edu, @AvahHawk in Discord group)                                                                                                             |
 | TA (volenteering) | Kevin Blair (@MadArkadian on Discord)                                                                                                                                         |
