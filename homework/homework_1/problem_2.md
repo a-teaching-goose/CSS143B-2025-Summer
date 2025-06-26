@@ -15,7 +15,7 @@ In this task, we are answering this by writting the code to sort an array. There
 
 ### Example
 
-Read the [unit test cases](https://github.com/a-teaching-goose/2024-spring-143-hw-1/blob/main/src/test/java/Problem2Test.java#L8) to understand how the code should behave. Only one input and its corresponding output is provided. You will be adding more as part of this task.
+Read the [unit test cases](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem2Test.java#L8) to understand how the code should behave. Only one input and its corresponding output is provided. You will be adding more as part of this task.
 
 ### Scoring
 

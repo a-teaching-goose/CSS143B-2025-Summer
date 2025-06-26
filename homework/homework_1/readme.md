@@ -1,11 +1,10 @@
-<img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/227803737-88a719d3-99cc-4d6f-9a29-c3e9d2ae2c6f.png">
 
-## Spring Into Action
+## Summer Into Action
 
 ### Dates
 
-    - Assigned: 3/26/2024
-    - Due: Saturday April 6 23:59:00 PDT 2024
+    - Assigned: 6/26/2025
+    - Due: Wednesday July 2 23:59:00 PDT 2025
 
 ## Goals ##
 
@@ -26,11 +25,11 @@ There are **FIVE** problems to solve. Please find the description of the first 4
 
 ### Code ###
 
-Code Repository: https://github.com/a-teaching-goose/2024-spring-143-hw-1 
+Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-1 
 
 ### Solution (available after homework due)
 
-- Code Repository: https://github.com/a-teaching-goose/2024-spring-143-hw-1-solution
+- Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-1-solution
 
 Homework submission without using this provided code will receive 0 point.
 
@@ -42,13 +41,13 @@ Your code is as correct as what the Github PR tests prove, and looks for the dou
 
 ### Work Instruction
 
-[Seasoned developers, please use this checklist to make sure steps are not missed](https://github.com/a-teaching-goose/CSS143B-2024-Spring/blob/main/homework/submission_checklist.md)
+[Seasoned developers, please use this checklist to make sure steps are not missed](https://github.com/a-teaching-goose/CSS143B-2025-Summer/blob/main/homework/submission_checklist.md)
 
 <img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/193482259-016e68b5-981d-4ba4-a399-06631d3ba675.png">
 
 The following are the steps:
 
-- Fork (means "duplicate") the instructor repo [https://github.com/a-teaching-goose/2024-spring-143-hw-1](https://github.com/a-teaching-goose/2024-spring-143-hw-1.git) to your own repo.
+- Fork (means "duplicate") the instructor repo [https://github.com/a-teaching-goose/2025-spring-143-hw-1](https://github.com/a-teaching-goose/2025-spring-143-hw-1.git) to your own repo.
 - In the Action tab of your repo, click the green button to enable Action.
 - Open your own repo in Intellij using "Get From Version Control System (VCS)".
 - Create a new branch called "work" (you can pick your own name here), and switch to this new branch (automatically in Intellij).

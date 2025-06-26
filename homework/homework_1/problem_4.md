@@ -27,7 +27,7 @@ So, let's learn this to stay on the positive side of it, and now.
 In this task,
 - Implement the *calculate* function in the *MillionDollarMaker* class. This is worth the 30 pt for this task.
 - For the sake of saneness, the function expects interest rate to be between -100% and 100%.
-- Add at least 1 new test case in the *waysToReachOneMillion* test to show how you would managed to get to a million dollar. Only add test cases in the [following location](https://github.com/a-teaching-goose/2024-spring-143-hw-1/blob/main/src/test/java/Problem4Test.java#L200). Note that this test passes if your result is above 1 million.
+- Add at least 1 new test case in the *waysToReachOneMillion* test to show how you would managed to get to a million dollar. Only add test cases in the [following location](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem4Test.java#L200). Note that this test passes if your result is above 1 million.
 
 <img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/192651032-a0e5ff4a-a8a8-4a44-9eeb-ad80c4a54e20.png">
 
@@ -40,4 +40,4 @@ Two side notes:
 
 ### Extra Credit (5pt)
 
-Write a paragraph in [a block of comment here](https://github.com/a-teaching-goose/2024-spring-143-hw-1/blob/main/src/test/java/Problem4Test.java#L218) in Problem4Test.java describing how you would apply the effect of compound interest for your benefits. This is not limited to money. For example, building a new habits, learning a new skills, paying off debt, etc. 
+Write a paragraph in [a block of comment here](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem4Test.java#L218) in Problem4Test.java describing how you would apply the effect of compound interest for your benefits. This is not limited to money. For example, building a new habits, learning a new skills, paying off debt, etc. 
