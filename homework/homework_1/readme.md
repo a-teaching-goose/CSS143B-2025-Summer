@@ -1,5 +1,6 @@
+<img width="499" alt="image" src="https://github.com/user-attachments/assets/0ac5c5e1-eab3-4b9f-b582-b5f9203760f6" />
 
-## Summer Into Action
+## Summer Rhythm
 
 ### Dates
 
@@ -25,11 +26,11 @@ There are **FIVE** problems to solve. Please find the description of the first 4
 
 ### Code ###
 
-Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-1 
+Code Repository: https://github.com/a-teaching-goose/2025-Spring-143A-hw-1 
 
-### Solution (available after homework due)
+### Solution
 
-- Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-1-solution
+- N/A (available after homework due)
 
 Homework submission without using this provided code will receive 0 point.
 
