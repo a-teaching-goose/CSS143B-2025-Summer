@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/252020/192636620-71f02afe-c1aa-4080-a94c-1b3c9f9f2a26.png)
+<img width="611" alt="image" src="https://github.com/user-attachments/assets/3f04072b-f682-487a-967f-673e37df4c50" />
 
 (sketch from [Duplicate Code](https://refactoring.guru/smells/duplicate-code))
 
