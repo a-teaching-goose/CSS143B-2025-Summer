@@ -13,7 +13,7 @@ Send the instructor Peng Du a private message in **Discord**, with the answers t
   5. What do you like about programming?
   6. What do you struggle the most when learning about programming?
   7. Feeling of the class so far and suggestions (wait till after the first week). Too fast? Too slow? Lecture too long? My accent hard to understand? 
-  8. What's your goal for this 143? Make your answer as specific as possible. Pass the test? Learn to debug? Learn Java?
+  8. What's your goal for this 143? Make your answer as specific as possible. Pass the test? Pass with what GPA range? Learn to debug? Learn Java?
   9. What do you think would be some of the largest challenges for you to achieve the goal? And what's your plan to tackle them?
   10. What's your system of study? One common thing from those who succeed and those who fail is both of them have actually the same goal: to succeed. The difference result usually lies in their system of study. For example, how do you schedule time? What do you do after each class to study? How do you take notes? How would you get help if there's difficulty?
   
