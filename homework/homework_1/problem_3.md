@@ -2,7 +2,7 @@
 
 (sketch from [Duplicate Code](https://refactoring.guru/smells/duplicate-code))
 
-## (20pt) Sum Of Non-uniques
+## (20pt) Sum Of Duplicates
 
 
 ### Setup
