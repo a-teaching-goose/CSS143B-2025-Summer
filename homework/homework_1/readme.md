@@ -26,7 +26,7 @@ There are **FIVE** problems to solve. Please find the description of the first 4
 
 ### 5pt extra credit toward midterm 1
 
-Submit a pull request to Canvas by Sunday (6/29) at midnight. It must include visible unit test results — either passing or failing — to be considered valid.
+Submit a pull request to Canvas by Sunday (6/29) at midnight. It must include visible unit test results — either passing or failing — to be considered valid. No testing run, no points.
 
 ### Code ###
 
