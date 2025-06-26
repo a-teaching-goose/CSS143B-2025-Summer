@@ -61,17 +61,17 @@ Output: 16
 Explanation: 2 appeared twice and 4 did 3 times. 2 x 2 + 4 x 3 = 16
 ```
 
-As part of the TODOs for this task, add your test in [this file](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem3Test.java). You can have more than one function if you like, but do not change any existing tests. 
+As part of the TODOs for this task, add your test in [this file](https://github.com/a-teaching-goose/2025-Summer-143A-hw-1/blob/main/src/test/java/Problem3Test.java). You can have more than one function if you like, but do not change any existing tests. 
 
 ### (5pt) Bonus point 
 
-How would you improve your code? Write your answer in this [comment section](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/main/java/Problem3.java#L10).
+How would you improve your code? Write your answer in this [comment section](https://github.com/a-teaching-goose/2025-Summer-143A-hw-1/blob/main/src/main/java/Problem3.java#L10).
 
 "Improve for what?", you ask.
 
 Well, as a starter, efficiency. Think about this: how many times does your code iterate through the array during the run? Every iteration takes time. Each iteration of the loop takes time, and it tends to increase the time a lot when the array size grows. If there's 100 elements in the array and every run it iterates 100 (size of the array) times, that's 10,000 elements to visit. If the array size is 10,000, it becomes 1 million elements to visit.
 
-To see the time complexity, a test called [largeArrayTest](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem3Test.java#L20) is provided with some tips in comments. Run it and see how long it takes. Now make some modification to your *SumOfNonUnique* function, and see whether you can reduce the running time. 
+To see the time complexity, a test called [largeArrayTest](https://github.com/a-teaching-goose/2025-Summer-143A-hw-1/blob/main/src/test/java/Problem3Test.java#L20) is provided with some tips in comments. Run it and see how long it takes. Now make some modification to your *SumOfNonUnique* function, and see whether you can reduce the running time. 
 
 Another possible improvement is code clarity. Is it hard to read? Maybe a better variable name? Some ideas? Sure. [Here](https://a-nickels-worth.blogspot.com/2016/04/a-guide-to-naming-variables.html) is a start.
 

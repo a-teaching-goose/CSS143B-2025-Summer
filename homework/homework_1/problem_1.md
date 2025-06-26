@@ -19,7 +19,7 @@ Introducing [Binary search](https://www.baeldung.com/java-binary-search)! And le
 
 ### Example
 
-Read the [unit test cases code](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/test/java/Problem1Test.java#L11) to understand how the binary search should behave. Given a certain input to the binary search, what is the expected outputs? Tests in software programming is more than just for checking answers. Properly written test codes also act like documentation. It explains the problem to be solved. Like musician can read music notes from other musicians, programmers should be used to reading codes written by others. 
+Read the [unit test cases code](https://github.com/a-teaching-goose/2025-Summer-143A-hw-1/blob/main/src/test/java/Problem1Test.java#L11) to understand how the binary search should behave. Given a certain input to the binary search, what is the expected outputs? Tests in software programming is more than just for checking answers. Properly written test codes also act like documentation. It explains the problem to be solved. Like musician can read music notes from other musicians, programmers should be used to reading codes written by others. 
 
 ### Notes
 

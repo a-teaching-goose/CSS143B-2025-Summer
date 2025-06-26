@@ -30,7 +30,7 @@ Submit a pull request to Canvas by Sunday (6/29) at midnight. It must include vi
 
 ### Code ###
 
-Code Repository: https://github.com/a-teaching-goose/2025-Spring-143A-hw-1 
+Code Repository: https://github.com/a-teaching-goose/2025-Summer-143A-hw-1 
 
 ### Solution
 
@@ -52,7 +52,7 @@ Your code is as correct as what the Github PR tests prove, and looks for the dou
 
 The following are the steps:
 
-- Fork (means "duplicate") the instructor repo [https://github.com/a-teaching-goose/2025-Spring-143A-hw-1](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1.git) to your own GitHub account.
+- Fork (means "duplicate") the instructor repo [https://github.com/a-teaching-goose/2025-Summer-143A-hw-1](https://github.com/a-teaching-goose/2025-Summer-143A-hw-1.git) to your own GitHub account.
 - In the Action tab of your repo, click the green button to enable Action.
 - Open your own repo in Intellij using "Get From Version Control System (VCS)".
 - Create a new branch called "work" (you can pick your own name here), and switch to this new branch (automatically in Intellij).
