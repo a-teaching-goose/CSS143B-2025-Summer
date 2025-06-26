@@ -1,4 +1,4 @@
-<img width="50%" alt="image" src="https://user-images.githubusercontent.com/252020/192649765-37511b3b-8d30-436e-9bd8-931798cbee3c.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/bbc5c0d1-9ae6-4477-9fb5-1f922f0d121e" />
 
 ## (30pt) Compound Interest
 
