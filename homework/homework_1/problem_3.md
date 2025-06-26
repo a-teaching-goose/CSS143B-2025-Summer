@@ -65,7 +65,7 @@ As part of the TODOs for this task, add your test in [this file](https://github.
 
 ### (5pt) Bonus point 
 
-How would you improve your code? Write your answer in a comment section.
+How would you improve your code? Write your answer in this [comment section](https://github.com/a-teaching-goose/2025-Spring-143A-hw-1/blob/main/src/main/java/Problem3.java#L10).
 
 "Improve for what?", you ask.
 
