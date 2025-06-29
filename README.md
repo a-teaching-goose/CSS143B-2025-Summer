@@ -82,10 +82,10 @@ final grade. For example, earning 950 points (or 95%) will get a 4.0. If you ear
 | 6/24, 6/26 | 1    | Course intro<br/>Java basics<br/>Git & GitHub<br/>Intro to homework submission |
 | 7/1, 7/3   | 2    | Java OOP (Class Design I), cont.                                               |                                                                                                                        |
 | 7/8, 7/10  | 3    | Java OOP (Class Design II)<br/>ADT concepts<br/>Intro to Testing<br/>          |
-| 7/15, 7/17 | 4    | Debugging and Exceptions<br/>Midterm 1                                         |
+| 7/15, 7/17 | 4    | Debugging and Exceptions<br/>Midterm 1 (7/17)                                         |
 | 7/22, 7/24 | 5    | Inheritance                                                                    |
 | 7/29, 7/31 | 6    | Recursion                                                                      |
-| 8/5, 8/7   | 7    | Linked Structures<br/>Midterm 2                                                |
+| 8/5, 8/7   | 7    | Linked Structures<br/>Midterm 2 (8/7)                                                |
 | 8/12, 8/14 | 8    | Complexity<br/>Sorting and Interfaces<br/>Final project                        |
 | 8/19       | 9    | *Last week of class* Tree ADT                                                  |
 | 8/21       | 9    | Final Exam during last lecture class hour                                      |
