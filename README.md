@@ -36,6 +36,8 @@ A minimum grade of 2.7 in CSS 161, CSS 142, or CSE 142.
 | Midterm exams              | 35        |
 | Final exam                | 25        |
 
+Note for quiz: 2 of your lowest-score quiz will be dropped. In another word, you are safe to miss two in-lecture quizes with penalty.
+
 ## Exams
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/edb7adb9-5525-4546-83e0-170c7463c47f" />
