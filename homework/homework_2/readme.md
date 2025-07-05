@@ -24,7 +24,7 @@ There are **FOUR** problems to solve:
 - [Task 3](task_3.md) (20pt)
 - [Task 4](task_4.md) (10pt)
 
-Task 1 and 2 use advanced OOP concept such as inheritence and polymorphism. We have not covered these yet but will do in the coming week. You can start with these if you are comfortable with these concepts. If not, start with task 3 and 4. 
+Task 1 and 2 use advanced OOP concepts such as inheritence and polymorphism. We have not covered these yet but will do in the coming week. You can start with these if you are comfortable with these concepts. If not, start with task 3 and 4. 
 
 ### 5pt extra credit toward midterm 2 
 
