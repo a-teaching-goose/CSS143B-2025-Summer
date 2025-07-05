@@ -2,7 +2,7 @@
 
 photo from this [article about data deduplication](https://towardsdev.com/an-introduction-to-data-deduplication-99c0efde0c18)
 
-## (25pt) Remove Duplicates From A Sorted Array
+## (20pt) Remove Duplicates From A Sorted Array
 
 Duplication is *almost* always bad for computer system. One exception is high availablibility system, and otherwise, it takes additional space to store and wastes precious computing power to sort through. 
 
