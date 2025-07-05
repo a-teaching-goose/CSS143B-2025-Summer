@@ -32,7 +32,7 @@ Same as problem 1, for 5pt out of this 25pt, at the beginning of the code, descr
 ### Testing (5pt)
 Only 1 test case is provided as an example. **Add at least another 5 cases.** For this, still get in the mindset of *attacking* your own code to make sure it works *no matter what* inputs it takes. The tests should be only added as test cases here:
 
-<img width="50%" alt="image" src="https://user-images.githubusercontent.com/252020/195519640-d8d39ca1-4073-4a25-80d0-f67cd8a35192.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/810fa27c-3c79-464b-b29d-7f80aa0a5a4b" />
 
 ### Notes
 
