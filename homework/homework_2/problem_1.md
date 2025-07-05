@@ -2,7 +2,7 @@
 
 ## (25pt) Sort Pets
 
-Hooray! We just landed our first user for the Elastic Array: Our local shelter will adopt it to store their data for pets. 
+Hooray! We just landed our first user for the Elastic Array: Our local shelter will adopt it for storing their data for pets. 
 
 In this task, you are to help the shelter implement functions to sort pet records.
 
