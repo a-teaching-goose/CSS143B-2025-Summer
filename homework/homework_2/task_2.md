@@ -16,7 +16,7 @@ There are two kinds of book in the store, fiction and romance.
 
 There are two kinds of movie in the store, action and comedy.
 
-Partial class implementation for Book, BookFiciton, BookRomance, Movie, MovieAction, MovieComedy are provided. Your task involves finishing all the parts marked with // TODO
+Partial class implementation for Book, BookFiciton, BookRomance, Movie, MovieAction, MovieComedy are provided. Your task involves finishing all the parts marked with // TODO.
 
 ### Notes
 
