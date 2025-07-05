@@ -1,6 +1,6 @@
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/684e53e2-e235-45f7-b441-c161900b9135" />
 
-## (25pt) Sort Pets
+## (40pt) Sort Pets
 
 Hooray! We just landed our first user for the Elastic Array: Our local shelter will adopt it for storing their data for pets. 
 
