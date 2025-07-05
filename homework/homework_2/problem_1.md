@@ -1,4 +1,4 @@
-<img width="537" alt="image" src="https://github.com/user-attachments/assets/684e53e2-e235-45f7-b441-c161900b9135" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/684e53e2-e235-45f7-b441-c161900b9135" />
 
 ## (25pt) Sort Pets
 
