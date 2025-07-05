@@ -19,9 +19,9 @@
 
 There are **FOUR** problems to solve:
 
-- [Task 1](task_1.md) (25pt)
-- [Task 2](task_2.md) (25pt)
-- [Task 3](task_3.md) (40pt)
+- [Task 1](task_1.md) (40pt)
+- [Task 2](task_2.md) (30pt)
+- [Task 3](task_3.md) (20pt)
 - [Task 4](task_4.md) (10pt)
 
 ### 5pt extra credit toward midterm 2 
