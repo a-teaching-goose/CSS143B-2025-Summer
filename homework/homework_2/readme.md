@@ -6,7 +6,7 @@
 
 ### Dates
 
-    - Assigned: 7/5/2024
+    - Assigned: 7/5/2025
     - Due: Sunday July 13 23:59:00 PDT 2025
 
 ## Goals ##
@@ -19,14 +19,18 @@
 
 There are **FOUR** problems to solve:
 
-- [Problem 1](problem_1.md) (25pt)
-- [Problem 2](problem_2.md) (25pt)
-- [Problem 3](problem_3.md) (40pt)
-- [Problem 4](problem_4.md) (10pt)
+- [Task 1](task_1.md) (25pt)
+- [Task 2](task_2.md) (25pt)
+- [Task 3](task_3.md) (40pt)
+- [Task 4](task_4.md) (10pt)
+
+### 5pt extra credit toward midterm 2 
+
+Submit a pull request to Canvas by Tuesday (7/8) at midnight. It must include visible unit test results — either passing or failing — to be considered valid. No testing run, no points.
 
 ### Code ###
 
-Code Repository: https://github.com/a-teaching-goose/2024-spring-143-hw-2 
+Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-2 
 
 Homework submission without using this provided code will receive 0 point.
 
@@ -38,13 +42,13 @@ Your code is as correct as what the Github PR tests prove, and looks for the dou
 
 ### Work Instruction
 
-[Seasoned developers, please use this checklist to make sure steps are not missed](https://github.com/a-teaching-goose/CSS143B-2024-Spring/blob/main/homework/submission_checklist.md)
+[Seasoned developers, please use this checklist to make sure steps are not missed](https://github.com/a-teaching-goose/CSS143A-2025-Summer/blob/main/homework/submission_checklist.md)
 
 <img width="60%" alt="image" src="https://user-images.githubusercontent.com/252020/193482259-016e68b5-981d-4ba4-a399-06631d3ba675.png">
 
 The following are the steps:
 
-- Fork (means "duplicate") the instructor repo https://github.com/a-teaching-goose/2024-spring-143-hw-2 to your own repo.
+- Fork (means "duplicate") the instructor repo https://github.com/a-teaching-goose/2025-spring-143-hw-2 to your own repo.
 - In the Action tab of your repo, click the green button to enable Action.
 - Open your own repo in Intellij using "Get From Version Control System (VCS)".
 - Create a new branch called "work" (you can pick your own name here), and switch to this new branch (automatically in Intellij).
