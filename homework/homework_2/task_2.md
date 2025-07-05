@@ -4,7 +4,7 @@
 
 This homework was developed based on Programming Projects 8.2 & 8.3 on page 518 in our textbook "Absolute Java" 6th edition.
 
-## (40pt) Design OOP for A Media Store
+## (30pt) Design OOP for A Media Store
 
 ### Setup
 
