@@ -1,4 +1,4 @@
-<img width="50%" alt="image" src="https://user-images.githubusercontent.com/252020/195507392-f826e4c3-2146-48ed-80c2-78ca8e38d65c.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/44f7ca38-73c7-4342-bcfb-0a8fa0abc7b0" />
 
 [photo credit](https://www.imdb.com/title/tt2709768/mediaviewer/rm2860979200/?ref_=tt_md_12)
 
@@ -6,8 +6,8 @@
 
 ### Dates
 
-    - Assigned: 4/11/2024
-    - Due: Sunday April 21 23:59:00 PDT 2024
+    - Assigned: 7/5/2024
+    - Due: Sunday July 13 23:59:00 PDT 2025
 
 ## Goals ##
 
