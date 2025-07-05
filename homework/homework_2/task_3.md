@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/252020/195517932-4b9f7144-e096-4498-969f-fd48c2ce94c2.png)
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0ca0d4c7-ced8-4301-8dbc-f0e96653a974" />
 
 photo from this [article about data deduplication](https://towardsdev.com/an-introduction-to-data-deduplication-99c0efde0c18)
 
