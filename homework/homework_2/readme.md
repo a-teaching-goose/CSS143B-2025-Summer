@@ -30,7 +30,7 @@ Submit a pull request to Canvas by Tuesday (7/8) at midnight. It must include vi
 
 ### Code ###
 
-Code Repository: https://github.com/a-teaching-goose/2025-spring-143-hw-2 
+Code Repository: https://github.com/a-teaching-goose/2025-Summer-143A-hw-2.git
 
 Homework submission without using this provided code will receive 0 point.
 
