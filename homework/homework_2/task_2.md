@@ -1,4 +1,4 @@
-<img width="50%" alt="image" src="https://user-images.githubusercontent.com/252020/195521321-c98b7530-5cd6-492c-be47-d65effce5ca1.png">
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c963c780-9536-44b8-b40e-f2393ab23552" />
      
 [sketch source](http://www.urbansketchers.org/2009/12/sketching-at-historic-bookstore-in.html) 
 
