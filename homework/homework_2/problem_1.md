@@ -6,7 +6,13 @@ Hooray! We just landed our first user for the Elastic Array: Our local shelter w
 
 In this task, you are to help the shelter implement functions to sort pet records.
 
-The task details can be found in the code. They are tagged with // TODO. Here's the way in IntelliJ to list all the TODOs:
+The task details can be found in the code. They are tagged with comments starting with
+
+```java
+// TODO
+```
+
+Here's the way in IntelliJ to list all the TODOs:
 
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/28b9a987-14d2-4531-b86d-531a1b868a9e" />
 
