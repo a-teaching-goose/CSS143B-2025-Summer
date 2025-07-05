@@ -9,7 +9,7 @@ This problem has 3 tasks:
 [![Video](http://img.youtube.com/vi/hOGAbL786hY/0.jpg)](https://youtu.be/hOGAbL786hY)
 
 
-- Then, list at least 5 points you find helpful from this lecture.
+- Then, list at least 5 points you find helpful from this lecture. 
 
 - Last, in the lecture Dr.Stickgold said "We live in a world where we want everything to be exact and precise, and the same every time". Do you think the same way? Explain your opinion for or against this.
 
