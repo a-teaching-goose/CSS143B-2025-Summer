@@ -1,7 +1,7 @@
 # CSS 143A Midterm Study Guide – Summer 2025
 
 ## Exam Info
-- **Duration**: 2 hours  
+- **Duration**: 2.5 hours  
 - **Format**: Mix of multiple choice, code reading, short answer, and coding  
 - **Allowed materials**: One A4 cheatsheet (front and back), handwritten or typed
 
