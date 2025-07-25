@@ -1,4 +1,4 @@
-<img width="60%" height="384" alt="image" src="https://github.com/user-attachments/assets/af161798-3fc4-4f49-ad63-0b1f1a5c8394" />
+<img width="40%" height="384" alt="image" src="https://github.com/user-attachments/assets/af161798-3fc4-4f49-ad63-0b1f1a5c8394" />
 
 ## Summer Smiles
 
