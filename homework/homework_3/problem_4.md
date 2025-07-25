@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/252020/201439671-04adca0c-67af-4892-ab0b-2371cc7a76cf.png)
 
-## Sort a single linked list RECURSIVELY （25pt)
+## Sort a single linked list RECURSIVELY （30pt)
 
 ### Setup
 
@@ -89,7 +89,7 @@ The sort function is provided to you
 
 This is the "glue" to put all 3 tasks together. And you need to write the other two functions:
 
-- Function 1 (10pt): 
+- Function 1 (15pt): 
 
 ```java
     // break the list in half from middle
