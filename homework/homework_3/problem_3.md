@@ -5,13 +5,13 @@ This assignment pertains to exploring secured systems within the context of stor
 
 ## (15pt) A Brute-force Hacker
 
-A rookie hacker is trying to crack the password of a vault to get the secret stored in it. The [vault](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Problem1/Vault.java#L18) is guarded by a password. If the password is correct, the "challenge" function will return the kept secret.
+A rookie hacker is trying to crack the password of a vault to get the secret stored in it. The [vault](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task2/Vault.java#L18) is guarded by a password. If the password is correct, the "challenge" function will return the kept secret.
 
-This hacker will use a brute-force method to guess the password by trying all possiblities. For each password, assume the range of character used is known, all possible permutations with the character in the range will be generated, and then each of them will be tried against the vault. See [this test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Problem1Test/hackVaultTest.java#L30) as an example.
+This hacker will use a brute-force method to guess the password by trying all possiblities. For each password, assume the range of character used is known, all possible permutations with the character in the range will be generated, and then each of them will be tried against the vault. See [this test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task2Test/hackVaultTest.java#L30) as an example.
 
 ### 1.1 (10pt) Write the code to output all permutations of a set of distinct numbers. ###
 
-Implement [this function](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Problem1/PasswordHacker.java#L29) which generates all the permutation based on the given character range.
+Implement [this function](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task2/PasswordHacker.java#L29) which generates all the permutation based on the given character range.
 
 *"Permutation"* by definition means:
 
@@ -48,14 +48,14 @@ Recursion must be used to solve this problem. Interestingly, you will also proba
 ### 1.2 (5pt) Remove dupication in a String. ###
 The allPermutation function assumes the input range string has no duplicates. The task for this part includes
 
-- Write a function [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Problem1/PasswordHacker.java#L37) that removes all duplicates in the input string. This is to be implemented using the [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) ADT.
-- Answer all the "what does this test tell us?" questions in the comments such as [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Problem1Test/strDeDupTest.java#L30), and
-- Write a [new test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Problem1Test/strDeDupTest.java#L98C20-L98C20) that's "cleaner" than the given tests. DO NOT CHANGE THE EXISTING TESTS.
+- Write a function [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task2/PasswordHacker.java#L37) that removes all duplicates in the input string. This is to be implemented using the [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) ADT.
+- Answer all the "what does this test tell us?" questions in the comments such as [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task2Test/strDeDupTest.java#L30), and
+- Write a [new test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task2Test/strDeDupTest.java#L98C20-L98C20) that's "cleaner" than the given tests. DO NOT CHANGE THE EXISTING TESTS.
 
-The hacker's [hack](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Problem1/PasswordHacker.java#L9) function is already given. Once the dedup and the all permutation functions are finished, all the tests in this problem should pass.
+The hacker's [hack](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task2/PasswordHacker.java#L9) function is already given. Once the dedup and the all permutation functions are finished, all the tests in this problem should pass.
 
 ### Extra credits
-- (5pt) Add [a better test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Problem1Test/allPermutationTest.java#L62).
+- (5pt) Add [a better test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task2Test/allPermutationTest.java#L62).
 - (5pt) Have a valid pull request created (bot run showing only unit test errors) before midnight (11:59pm) on Monday 5/13 PDT. Please leave a comment on Canvas to remind the grader when finishing this.
 
 ### In real life
