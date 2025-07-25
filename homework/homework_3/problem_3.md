@@ -49,8 +49,8 @@ Recursion must be used to solve this problem. Interestingly, you will also proba
 The allPermutation function assumes the input range string has no duplicates. The task for this part includes
 
 - Write a function [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/PasswordHacker.java#L37) that removes all duplicates in the input string. This is to be implemented using the [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) ADT.
-- Answer all the "what does this test tell us?" questions in the comments such as [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/strDeDupTest.java#L30), and
-- Write a [new test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/strDeDupTest.java#L98C20-L98C20) that's "cleaner" than the given tests. DO NOT CHANGE THE EXISTING TESTS.
+- Answer all the "what does this test tell us?" questions in the comments such as [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/StrDeDupTest.java#L30), and
+- Write a [new test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/StrDeDupTest.java#L98C20-L98C20) that's "cleaner" than the given tests. DO NOT CHANGE THE EXISTING TESTS.
 
 The hacker's [hack](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/PasswordHacker.java#L9) function is already given. Once the dedup and the all permutation functions are finished, all the tests in this problem should pass.
 
