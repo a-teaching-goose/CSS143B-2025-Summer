@@ -113,7 +113,4 @@ This function takes two sorted linked lists, merges them into one sorted list, a
 
 Tests are provided for the above two functions. Once both tests passed, the sort list function should also pass its test. And that feels nice. 
 
-### Extra Credits
-Implement findMidAndBreak with no more than one loop through the list to get 5 points extra.
-
 Happy sorting :)
