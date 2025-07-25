@@ -1,3 +1,4 @@
+<img width="40%" height="1024" alt="image" src="https://github.com/user-attachments/assets/cc17d63f-3f73-4494-8a0b-66141fcfe506" />
 
 ## (5pt) Polymorphism Simulator
 
