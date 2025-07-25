@@ -2,9 +2,6 @@
 
 ## Sort a single linked list RECURSIVELY （25pt)
 
-### Team Project
-This task is a team project. The two functions to be implemented can be worked on two separate persons from our class. Follow the comments and add the name of your team members in the code upon finish. If you prefer to work solo, that's also fine. If you want to work on one of the functions but cannot find a team members, please ping the instructor. Peng can also act as your team member. 
-
 ### Setup
 
 In this task, we are writing the code to sort a single linked list. 
