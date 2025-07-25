@@ -1,5 +1,5 @@
 
-<img width="45%" alt="image" src="https://user-images.githubusercontent.com/252020/198499274-fac0313b-0efd-4cdf-adbc-f4cca155180f.png">
+<img width="45%" height="260" alt="image" src="https://github.com/user-attachments/assets/36bdac67-6a3d-4b87-bab0-b43550e51bf9" />
 
 ## Single Linked List
 
