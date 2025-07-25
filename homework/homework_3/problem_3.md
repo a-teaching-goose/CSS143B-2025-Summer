@@ -56,7 +56,7 @@ The hacker's [hack](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/bl
 
 ### Extra credits
 - (5pt) Add [a better test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/allPermutationTest.java#L62).
-- (5pt) Have a valid pull request created (bot run showing only unit test errors) before midnight (11:59pm) on Monday 7/28 PDT. Please leave a comment on Canvas to remind the grader when finishing this. This 5pt will be applied toward your final exam.
+- (5pt) Have a valid pull request created (bot run showing unit test running) before midnight (11:59pm) on Monday 7/28 PDT. Please leave a comment on Canvas to remind the grader when finishing this. This 5pt will be applied toward your final exam. If unit test doesn't have any run output, there's no point.
 
 ### In real life
 Does brute-force work in real life for guessing a password? [Here](https://en.wikibooks.org/wiki/Cryptography/Brute_force_attack#:~:text=As%20of%20the%20year%202002,project%20in%20the%20late%201990s.)'s a good read.
