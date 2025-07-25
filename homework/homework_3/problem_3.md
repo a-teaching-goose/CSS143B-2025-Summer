@@ -1,4 +1,4 @@
-<img width="433" alt="image" src="https://github.com/a-teaching-goose/CSS143B-2024-Spring/assets/252020/48f46c66-8864-40ae-9f4c-5e3aefdf3c8f">
+<img width="45%" height="373" alt="image" src="https://github.com/user-attachments/assets/e104353d-dc32-458e-be5e-f2573649a2a0" />
 
 ## Disclaimer
 This assignment pertains to exploring secured systems within the context of storytelling. By completing this assignment, students implicitly agree not to employ the knowledge acquired for any malicious activities.
