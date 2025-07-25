@@ -6,8 +6,6 @@
 
 In this task, we are writing the code to sort a single linked list. 
 
-This problem has been discussed in the lecture. Here's the [slides](https://github.com/a-teaching-goose/CSS143B-2024-Spring/tree/main/week_07_dictionary_recursion).
-
 To be honest, the solution is pretty difficult to come up with (doesn't mean your shouldn't try), and it's not really the point for a homework. To make life a bit easier, the algorithm will be presented to you here. All you need to do is put the idea into code and see it come alive running, backed by tests. The followoing paragraph will describe the algorithm. You might want to pause here for some thinking if you want to challenge yourself to come up with your own algorithm following the above requirements.
 
 Note that his linked list implementation does *NOT* use a dummy node.
