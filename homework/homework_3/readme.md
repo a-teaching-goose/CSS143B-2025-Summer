@@ -1,6 +1,6 @@
-<img width="70%" alt="image" src="https://user-images.githubusercontent.com/252020/198380754-ca89f1c1-2c8e-4394-afe0-e343a84f0318.png">
+<img width="282" height="179" alt="image" src="https://github.com/user-attachments/assets/9f170421-8bd8-493c-b09b-0c63a123ee6f" />
 
-## Poker Face
+## Summer Smiles
 
 ### Dates
 
