@@ -20,7 +20,7 @@ There are **FOUR** problems to solve:
 - [Problem 3](problem_3.md) (20pt) - with 10 pt total extra credit, where 5pt of it goes towards final exam
 - [Problem 4](problem_4.md) (30pt)
 - [Problem 5](problem_5.md) (5pt)
-- [Problem 6](problem_6.md) (10pt)
+- [Problem 6](problem_6.md) (10pt) - No coding.
 
 ### Code ###
 
