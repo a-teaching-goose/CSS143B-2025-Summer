@@ -15,13 +15,12 @@ A submission is valid for grading if unit test run and show results (passed or f
 
 ## Problem Points Breakdown
 
-- **Problem 1:** 20 points
-- **Problem 2:** 20 points
+- **Problem 1:** 40 points
+- **Problem 2:** 30 points
 - **Problem 3:** 20 points
-- **Problem 4:** 30 points
-- **Problem 5:** 10 points (Survey)
+- **Problem 4:** 10 points
 
-**Total Possible Points:** 80 points for problems + 20 points for memory check = **100 points**.
+**Total Possible Points:** **100**.
 
 ## Scoring Rules for Each Problem
 
