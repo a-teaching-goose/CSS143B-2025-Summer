@@ -25,7 +25,7 @@
 
 ### Code ###
 
-[Starter code](https://github.com/a-teaching-goose/2025-Spring-143-final-project).
+[Code repo](https://github.com/a-teaching-goose/2025-Spring-143-final-project). Same as any homework, submit your PR in canvas.
 
 All tests are provided to you. Upon finish, all tests should pass. DO NOT REMOVE OR CHANGE GIVEN TESTS.
 
