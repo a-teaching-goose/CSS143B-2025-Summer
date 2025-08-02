@@ -59,7 +59,7 @@ Upon finish, not only your test should pass all the tests, its search performanc
 
 Here's an example:
 
-<img width="30%" alt="image" src="https://user-images.githubusercontent.com/252020/204441393-9b708e68-8cd3-494b-8e85-1502b2d6f411.png">
+<img width="30%" height="541" alt="image" src="https://github.com/user-attachments/assets/5d64d558-0eb0-4c68-bc4a-6da03ba4071e" />
 
 Here our search only takes about 15% of the running time of the naive search.
 
@@ -79,7 +79,7 @@ Start the webiste on your dev machine. Then go to browser and type "http://local
 
 Note that all the above kinds of tests will be run in the GitHub pull request bot validation.
 
-<img width="30%" alt="image" src="https://user-images.githubusercontent.com/252020/204446960-1ca0ae6e-a8f7-4387-bae6-598ccb877f3d.png">
+<img width="30%" height="237" alt="image" src="https://github.com/user-attachments/assets/e5cd1e36-5522-4225-80c7-9b7066a21019" />
 
 
 ### The Design
@@ -91,5 +91,5 @@ Ready for taking on this work? The design of indexer and searcher is [here](desi
 - (1pt) Answer [this question](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L13) in comments.
 - (1pt) Your search performance does beat the naive version performance. Add your proof [here](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L71).
 - (1pt) the footer of the website says this 
-<img width="30%" alt="image" src="https://user-images.githubusercontent.com/252020/204657635-f2d03f46-ff11-49a9-9b2c-3010b27d5fe2.png">
+<img width="30%" height="245" alt="image" src="https://github.com/user-attachments/assets/fee8b290-7b6e-4a39-99da-69a24600c8f4" />
 This doesn't look right. Add a fix to correct this to "UW Bothell CSS 143B, by [your name]", replace "your name" with your actualy name.
