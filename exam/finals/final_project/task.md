@@ -91,5 +91,7 @@ Ready for taking on this work? The design of indexer and searcher is [here](desi
 - (1pt) Answer [this question](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L13) in comments.
 - (1pt) Your search performance does beat the naive version performance. Add your proof [here](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L71).
 - (1pt) the footer of the website says this 
+
 <img width="30%" height="245" alt="image" src="https://github.com/user-attachments/assets/fee8b290-7b6e-4a39-99da-69a24600c8f4" />
+
 This doesn't look right. Add a fix to correct this to "UW Bothell CSS 143B, by [your name]", replace "your name" with your actualy name.
