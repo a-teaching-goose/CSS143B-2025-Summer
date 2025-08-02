@@ -15,7 +15,7 @@
 
 ### Team Project
 
-<img width="30%" alt="image" src="https://user-images.githubusercontent.com/252020/204436909-03b5e6c9-bb93-48bd-81c3-a4712174085f.png">
+<img width="30%" height="284" alt="image" src="https://github.com/user-attachments/assets/f742b87c-d2ec-4044-8845-72b8a36844a6" />
 
 - This is a team-optioanl project. 
 - A team can have from just yourself to up to 5 members in total. 
