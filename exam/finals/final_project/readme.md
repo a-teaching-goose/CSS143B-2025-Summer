@@ -11,7 +11,7 @@
 
 ### Problems To Solve
 
-[Tasks](task.md) (50pt, as 50% for final exam)
+[Tasks](task.md) (60pt, as 60% for final exam)
 
 ### Team Project
 
