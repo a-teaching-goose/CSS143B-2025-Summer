@@ -87,9 +87,9 @@ Note that all the above kinds of tests will be run in the GitHub pull request bo
 Ready for taking on this work? The design of indexer and searcher is [here](design.md).
 
 ### Extra Credits
-- (5pt) Add a new integration test (in its own function) in [IntegrationTest](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/test/java/IntegrationTest.java) with at least 3 new documents, and at least 5 search cases. This is a new test with new documents, not new additional documents to the existing test. DO NOT CHANGE THE EXISTING TESTS. The "5 search cases" means 5 different search phrases. And of course, this new test needs to pass to qualify for the extra credits.
-- (2pt) Answer [this question](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L13) in comments.
-- (2pt) Your search performance does beat the naive version performance. Add your proof [here](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L71).
+- (3pt) Add a new integration test (in its own function) in [IntegrationTest](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/test/java/IntegrationTest.java) with at least 3 new documents, and at least 5 search cases. This is a new test with new documents, not new additional documents to the existing test. DO NOT CHANGE THE EXISTING TESTS. The "5 search cases" means 5 different search phrases. And of course, this new test needs to pass to qualify for the extra credits.
+- (1pt) Answer [this question](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L13) in comments.
+- (1pt) Your search performance does beat the naive version performance. Add your proof [here](https://github.com/a-teaching-goose/2025-Spring-143-final-project/blob/main/src/main/java/edu/uwb/css143/service/SearcherImpl.java#L71).
 - (1pt) the footer of the website says this 
 <img width="30%" alt="image" src="https://user-images.githubusercontent.com/252020/204657635-f2d03f46-ff11-49a9-9b2c-3010b27d5fe2.png">
 This doesn't look right. Add a fix to correct this to "UW Bothell CSS 143B, by [your name]", replace "your name" with your actualy name.
