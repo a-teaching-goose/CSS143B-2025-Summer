@@ -1,4 +1,4 @@
-<img width="359" alt="image" src="https://user-images.githubusercontent.com/252020/204440814-4c9736a0-a90e-48e9-a574-2af72d4ac32c.png">
+<img width="30%" height="374" alt="image" src="https://github.com/user-attachments/assets/8eb3fe0f-6a82-464c-b68f-405802e5b816" />
 
 
 ## A (Mini) Search Engine (50pt)
