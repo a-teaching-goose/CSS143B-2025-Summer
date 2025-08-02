@@ -9,7 +9,7 @@ In this project, we are going to build a mini search engine that can perform fas
 
 The idea and algorithm design of this project original came from [this unfortunately-no-longer-avaialble post :(](http://www.ardendertat.com/2011/05/30/how-to-implement-a-search-engine-part-1-create-index/). The original post was using Python. Here we'll use Java, and it's been built into a fully functional website. 
 
-This project and its solution are discussed in greater details in [4 "walkthrough" videos](https://www.youtube.com/playlist?list=PLmZYijop2pDbvcFBo_00k0QpdHPnG4PJV).
+This project and its solution are discussed in greater details in [4 "walkthrough" videos](https://www.youtube.com/playlist?list=PLmZYijop2pDatP34RIAYGXsCJfNTUG5RR).
 
 ### The Search Engine
 
