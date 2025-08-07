@@ -48,6 +48,9 @@ abstract class Pet extends Animal {
     }
     public abstract void receiveTreat();
     public abstract int getAge();
+    public speak(String words, int times) {
+        ...
+    }
 }
 
 class Dog extends Pet {
