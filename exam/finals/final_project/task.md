@@ -36,7 +36,7 @@ The code for website is way beyond this class, so this part is provided to you. 
 
 After this 143 semester, this project would also be a good starting point if you need to create a website of your own. This website actually was made from recycling a startup project of the instructor.
 
-[Here](http://35.89.61.70:8081) is what the project website looks like when the search engine code is finished. Use this to see how searching should work.
+[Here](http://ec2-18-236-66-224.us-west-2.compute.amazonaws.com:8081/) is what the project website looks like when the search engine code is finished. Use this to see how searching should work.
 
 The website works on port 8081. On your local machine, open it by typing *http://localhost:8081* in a browser.
 
