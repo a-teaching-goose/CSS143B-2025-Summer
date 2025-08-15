@@ -5,7 +5,7 @@
 ### Dates
 
   - Assigned: 07/25/2025
-  - Due: Saturday August 13 23:59:00 PDT 2025
+  - Due: Friday August 15 23:59:00 PDT 2025
 
 ## Goals ##
 
