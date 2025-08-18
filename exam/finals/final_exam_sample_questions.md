@@ -138,7 +138,7 @@ When considering performance tradeoffs between array, linked list, and binary se
 
 ## Question 11 (5pt): Coding
 
-Implement the vertical number print.
+Implement the vertical number print. Can you do it without using recursion?
 
 ---
 
