@@ -34,11 +34,9 @@
 ---
 
 ## 4. Algorithmic Problem-Solving (Bridge Puzzle Type)
-- Be familiar with algorithmic puzzles involving:
+- Be familiar with the bridge puzzles involving:
   - Time/resource constraints  
-  - Optimizing sequences of moves  
-- Practice reasoning about trade-offs such as fastest + slowest crossing together, who returns, etc.  
-- Be able to explain why a solution does or does not work under strict constraints.
+  - Optimizing sequences of moves to meet the lamp time constrait 
 
 ---
 
@@ -46,7 +44,7 @@
 - Understand the difference:
   - Shallow copy → copies references  
   - Deep copy → duplicates all data, so modifying one does not affect the other  
-- Recognize when `addAll()` or constructor-based copying only performs a shallow copy.  
+- Recognize when `addAll()` from List or constructor-based copying only performs a shallow copy.  
 - Write tests that detect the bug (changing one collection should not affect the other).  
 - Implement a correct deep copy of a nested list structure in Java.
 
@@ -70,9 +68,7 @@
 ---
 
 ## 8. Search Optimization
-- Recall why indexing improves search efficiency:
-  - Naive search → scan all documents word by word  
-  - Indexed search → use a hash map / inverted index for faster lookup  
+- Recall why indexing improves search efficiency in the final project:
 - Understand caching and parallelization as valid optimizations.  
 - Be able to reason about what is not an optimization (e.g., removing indexes).
 
@@ -88,18 +84,8 @@
 ---
 
 ## 10. Coding with Stacks
-- Be comfortable using a Stack in Java to reverse or reorder values.  
+- Be comfortable using a Stack instead of recursion in Java to reverse or reorder values.  
 - Practice extracting digits from numbers and outputting them in a specific order.  
 - Implement solutions without recursion, using iteration plus a stack.
-
----
-
-## 11. Unit Testing (Extra Credit)
-- Understand the value of unit tests even when they cannot guarantee correctness:
-  - Catching regressions  
-  - Increasing confidence in correctness  
-  - Clarifying expected behavior  
-  - Improving design and modularity  
-- Be able to explain why testing is still worthwhile despite limitations.
 
 ---
