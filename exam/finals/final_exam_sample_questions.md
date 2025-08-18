@@ -59,13 +59,11 @@ What is the pre-order, in-order and post-order traversal of the above tree
 
 ---
 
-## Question 2 (6 pt): Implement isFib that stores a Fib sequence in a balanced binary search tree 
-
-Given the following unit tests for the isFib:
+## Question 2 (6 pt): Implement generateFibBST that stores a Fib sequence given in a List in a balanced binary search tree 
 
 ```java
 public class FibTest {
-    private TreeNode<Integer> generateBST(List<Integer> sortedNumbers) {
+    private TreeNode<Integer> generateFibBST(List<Integer> fibNumbers) {
         // TODO: your code here
 
 
