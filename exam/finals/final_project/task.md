@@ -1,7 +1,7 @@
 <img width="30%" height="374" alt="image" src="https://github.com/user-attachments/assets/8eb3fe0f-6a82-464c-b68f-405802e5b816" />
 
 
-## A (Mini) Search Engine (50pt)
+## A (Mini) Search Engine (60pt)
 
 Ready to take on google yet? Let's give it a try. We'll call this "project Elgoog" ;)
 
