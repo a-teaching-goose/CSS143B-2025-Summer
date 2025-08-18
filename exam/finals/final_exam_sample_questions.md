@@ -65,26 +65,6 @@ Given the following unit tests for the isFib:
 
 ```java
 public class FibTest {
-    @Test
-    public void fibTree() {
-        List<List<Integer>> numbers = new ArrayList<>(
-                Arrays.asList(
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5)),
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5, 8)),
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5, 8, 13, 21, 34)),
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610)),
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55)),
-                        new ArrayList<>(Arrays.asList(0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597,
-                                2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040))
-                )
-        );
-
-        for (List<Integer> numList : numbers) {
-            TreeNode<Integer> root = generateBST(numList);
-            assertTrue("test case: " + numList, Fib.isFib(root));
-        }
-    }
-
     private TreeNode<Integer> generateBST(List<Integer> sortedNumbers) {
         // TODO: your code here
 
@@ -94,6 +74,8 @@ public class FibTest {
     }
 }
 ```
+
+Hint: homework 3 has some of this code.
 
 ---
 
