@@ -15,10 +15,14 @@ A submission is valid for grading if unit test run and show results (passed or f
 
 ## Problem Points Breakdown
 
-- **Problem 1:** 40 points
-- **Problem 2:** 30 points
+- **Problem 1:** 30 points
+- **Problem 2:** 5 points
 - **Problem 3:** 20 points
-- **Problem 4:** 10 points
+- **Problem 4:** 30 points
+- **Problem 5:** 5 points
+- **Problem 6:** 10 points
+
+10pt total extra credit, 5 goes toward the final exam
 
 **Total Possible Points:** **100**.
 
