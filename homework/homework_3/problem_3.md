@@ -3,13 +3,13 @@
 ## Disclaimer
 This assignment pertains to exploring secured systems within the context of storytelling. By completing this assignment, students implicitly agree not to employ the knowledge acquired for any malicious activities.
 
-## (15pt) A Brute-force Hacker
+## (20pt) A Brute-force Hacker
 
 A rookie hacker is trying to crack the password of a vault to get the secret stored in it. The [vault](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/Vault.java#L18) is guarded by a password. If the password is correct, the "challenge" function will return the kept secret.
 
 This hacker will use a brute-force method to guess the password by trying all possiblities. For each password, assume the range of character used is known, all possible permutations with the character in the range will be generated, and then each of them will be tried against the vault. See [this test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/StrDeDupTest.java#L30) as an example.
 
-### 3.1 (10pt) Write the code to output all permutations of a set of distinct numbers. ###
+### 3.1 (15pt) Write the code to output all permutations of a set of distinct numbers. ###
 
 Implement [this function](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/PasswordHacker.java#L29) which generates all the permutation based on the given character range.
 
