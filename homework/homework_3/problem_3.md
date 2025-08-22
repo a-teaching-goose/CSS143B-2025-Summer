@@ -9,7 +9,7 @@ A rookie hacker is trying to crack the password of a vault to get the secret sto
 
 This hacker will use a brute-force method to guess the password by trying all possiblities. For each password, assume the range of character used is known, all possible permutations with the character in the range will be generated, and then each of them will be tried against the vault. See [this test](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/test/java/Task3Test/StrDeDupTest.java#L30) as an example.
 
-### 1.1 (10pt) Write the code to output all permutations of a set of distinct numbers. ###
+### 3.1 (10pt) Write the code to output all permutations of a set of distinct numbers. ###
 
 Implement [this function](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/PasswordHacker.java#L29) which generates all the permutation based on the given character range.
 
@@ -45,7 +45,7 @@ For this problem, we can assume all characters in the input are unique. No dupli
 
 Recursion must be used to solve this problem. Interestingly, you will also probably need a loop.
 
-### 1.2 (5pt) Remove dupication in a String. ###
+### 3.2 (5pt) Remove dupication in a String. ###
 The allPermutation function assumes the input range string has no duplicates. The task for this part includes
 
 - Write a function [here](https://github.com/a-teaching-goose/2025-Summer-143A-hw-3/blob/main/src/main/java/Task3/PasswordHacker.java#L37) that removes all duplicates in the input string. This is to be implemented using the [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) ADT.
